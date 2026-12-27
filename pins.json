@@ -1,0 +1,34 @@
+{
+  "verified_device": {
+    "model": "Kindle Paperwhite 3 (KP3 / Paperwhite 第 7 代)",
+    "serial_prefix": "G090",
+    "firmware": "5.16.2.1.1",
+    "architecture": "legacy_softfloat",
+    "koreader_arch": "kindlepw2",
+    "kual_variant": "coplate",
+    "jailbreak": "WinterBreak v2.1.0",
+    "note": "真机实测基准机型；其他型号固件按 data/ 里的 KindleModding 官方兼容表判定，不再一刀切拒绝，但也不视作已逐台实测。"
+  },
+  "upstream_skill": {
+    "repo": "https://github.com/LiamZJU/kindle-weread-skill",
+    "version": "v0.1",
+    "license": "MIT",
+    "warning": "只使用按官方表匹配到的 WinterBreak / AdBreak 路线；严禁 --method languagebreak（会清空整台设备）。"
+  },
+  "simpleui": {
+    "version": "3.2.0",
+    "repo": "https://github.com/doctorhetfield-cmd/simpleui.koplugin",
+    "license": "GPL-3.0",
+    "url": "https://github.com/doctorhetfield-cmd/simpleui.koplugin/releases/download/3.2.0/simpleui.koplugin.zip",
+    "sha256": "65c564bcd1b0c9014ff32da12dc890b0099c4bc73ee487452a43ce96cd5fc065",
+    "extract_dir": "simpleui.koplugin"
+  },
+  "zlibrary": {
+    "version": "v1.0.72",
+    "repo": "https://github.com/ZlibraryKO/zlibrary.koplugin",
+    "license": "AGPL-3.0",
+    "url": "https://github.com/ZlibraryKO/zlibrary.koplugin/releases/download/v1.0.72-67374bd63f9f9f28569718e72ee197d32c08cb79/zlibrary_plugin_v1.0.72.zip",
+    "sha256": "653cce5a9adb62a4524115ab3bcc63f21cc5ae211701a0884ac07ee35f26ce6d",
+    "extract_dir": "plugins/zlibrary.koplugin"
+  }
+}

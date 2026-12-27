@@ -1,0 +1,468 @@
+[
+ {
+  "generation_nickname": "K1",
+  "amazon_name": "Kindle (1st Generation)",
+  "serial_version": 0,
+  "jailbreak": "LEGACY",
+  "device_codes": [
+   "01"
+  ]
+ },
+ {
+  "generation_nickname": "K2",
+  "amazon_name": "Kindle (2nd Generation)",
+  "serial_version": 0,
+  "jailbreak": "<a href=\"/jailbreaking/Legacy/K2DXDXGK3-Jailbreak/\">NiLuJe K2/DX/DXG/K3 Jailbreak</a>",
+  "device_codes": [
+   "02",
+   "03"
+  ]
+ },
+ {
+  "generation_nickname": "DX",
+  "amazon_name": "Kindle DX (2nd Generation)",
+  "serial_version": 0,
+  "jailbreak": "<a href=\"/jailbreaking/Legacy/K2DXDXGK3-Jailbreak/\">NiLuJe K2/DX/DXG/K3 Jailbreak</a>",
+  "device_codes": [
+   "04",
+   "05",
+   "09"
+  ]
+ },
+ {
+  "generation_nickname": "K3",
+  "amazon_name": "Kindle Keyboard (3rd Generation)",
+  "serial_version": 0,
+  "jailbreak": "<a href=\"/jailbreaking/Legacy/K2DXDXGK3-Jailbreak/\">NiLuJe K2/DX/DXG/K3 Jailbreak</a>",
+  "device_codes": [
+   "06",
+   "08",
+   "0A"
+  ]
+ },
+ {
+  "generation_nickname": "K4",
+  "amazon_name": "Kindle (4th Generation)",
+  "serial_version": 0,
+  "jailbreak": "<a href=\"/jailbreaking/Legacy/K4-Jailbreak/\">NiLuJe K4 Jailbreak</a>",
+  "device_codes": [
+   "0E"
+  ]
+ },
+ {
+  "generation_nickname": "KT",
+  "amazon_name": "Kindle Touch (4th Generation)",
+  "serial_version": 0,
+  "jailbreak": "<a href=\"/jailbreaking/Legacy/K5-Jailbreak/\">K5 JailBreak (5.0.x - 5.4.4.2)</a>",
+  "device_codes": [
+   "0F",
+   "10",
+   "11",
+   "12"
+  ]
+ },
+ {
+  "generation_nickname": "PW",
+  "amazon_name": "Kindle Paperwhite (5th Generation)",
+  "serial_version": 0,
+  "jailbreak": "<a href=\"/jailbreaking/WinterBreak2\">WinterBreak2 < 5.16.4</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak</a>",
+  "device_codes": [
+   "1B",
+   "1C",
+   "1D",
+   "1F",
+   "20",
+   "24"
+  ]
+ },
+ {
+  "generation_nickname": "K4",
+  "amazon_name": "Kindle (5th Generation)",
+  "serial_version": 0,
+  "jailbreak": "<a href=\"/jailbreaking/Legacy/K4-Jailbreak/\">NiLuJe K4 Jailbreak</a>",
+  "device_codes": [
+   "23"
+  ]
+ },
+ {
+  "generation_nickname": "PW2",
+  "amazon_name": "Kindle Paperwhite (6th Generation)",
+  "serial_version": 0,
+  "jailbreak": "<a href=\"/jailbreaking/WinterBreak2\">WinterBreak2 < 5.16.4</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak</a>",
+  "device_codes": [
+   "5A",
+   "D4",
+   "D5",
+   "D6",
+   "D7",
+   "D8",
+   "F2",
+   "17",
+   "5F",
+   "60",
+   "61",
+   "62",
+   "F4",
+   "F9"
+  ]
+ },
+ {
+  "generation_nickname": "KV",
+  "amazon_name": "Kindle Voyage (7th Generation)",
+  "serial_version": 0,
+  "jailbreak": "<a href=\"/jailbreaking/WinterBreak2\">WinterBreak2 < 5.16.4</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak</a>",
+  "device_codes": [
+   "13",
+   "54",
+   "2A",
+   "4F",
+   "52",
+   "53"
+  ]
+ },
+ {
+  "generation_nickname": "KT2",
+  "amazon_name": "Kindle (7th Generation)",
+  "serial_version": 0,
+  "jailbreak": "<a href=\"/jailbreaking/WinterBreak2\">WinterBreak2 < 5.16.4</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak</a>",
+  "device_codes": [
+   "C6",
+   "DD"
+  ]
+ },
+ {
+  "generation_nickname": "PW3",
+  "amazon_name": "Kindle Paperwhite (7th Generation)",
+  "serial_version": 1,
+  "jailbreak": "<a href=\"/jailbreaking/WinterBreak2\">WinterBreak2 < 5.16.4</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak</a>",
+  "device_codes": [
+   "0G1",
+   "0G2",
+   "0G4",
+   "0G5",
+   "0G6",
+   "0G7",
+   "0KB",
+   "0KC",
+   "0KD",
+   "0KE",
+   "0KF",
+   "0KG",
+   "0LK",
+   "0LL",
+   "TTT"
+  ]
+ },
+ {
+  "generation_nickname": "KOA",
+  "amazon_name": "Kindle Oasis (8th Generation)",
+  "serial_version": 1,
+  "jailbreak": "<a href=\"/jailbreaking/WinterBreak2\">WinterBreak2 < 5.16.4</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak</a>",
+  "device_codes": [
+   "0GC",
+   "0GD",
+   "0GR",
+   "0GS",
+   "0GT",
+   "0GU"
+  ]
+ },
+ {
+  "generation_nickname": "KT3",
+  "amazon_name": "Kindle (8th Generation)",
+  "serial_version": 1,
+  "jailbreak": "<a href=\"/jailbreaking/WinterBreak2\">WinterBreak2 < 5.16.4</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak</a>",
+  "device_codes": [
+   "0DU",
+   "0K9",
+   "0KA"
+  ]
+ },
+ {
+  "generation_nickname": "KM",
+  "amazon_name": "Kindle x Migu",
+  "serial_version": 1,
+  "jailbreak": "Runs Android - Try traditional Android JB methods",
+  "device_codes": [
+   "0NG"
+  ]
+ },
+ {
+  "generation_nickname": "KOA2",
+  "amazon_name": "Kindle Oasis (9th Generation)",
+  "serial_version": 1,
+  "jailbreak": "<a href=\"/jailbreaking/WinterBreak2\">WinterBreak2 < 5.16.4</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak</a>",
+  "device_codes": [
+   "0LM",
+   "0LN",
+   "0LP",
+   "0LQ",
+   "0P1",
+   "0P2",
+   "0P6",
+   "0P7",
+   "0P8",
+   "0S1",
+   "0S2",
+   "0S3",
+   "0S4",
+   "0S7",
+   "0SA"
+  ]
+ },
+ {
+  "generation_nickname": "PW4",
+  "amazon_name": "Kindle Paperwhite (10th Generation)",
+  "serial_version": 1,
+  "jailbreak": "<a href=\"/jailbreaking/Sanctuary\">Sanctuary 5.16.4 - 5.18.3</a><br><br><a href=\"/jailbreaking/WinterBreak2\">WinterBreak2 < 5.16.4</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak < 5.18.1</a><br><br><a href=\"/jailbreaking/SpringBreak\">SpringBreak 5.18.1.1.1</a><br><br><a href=\"/jailbreaking/AdBreak\">AdBreak 5.18.1 - 5.18.5.0.1</a>",
+  "device_codes": [
+   "0PP",
+   "0T1",
+   "0T2",
+   "0T3",
+   "0T4",
+   "0T5",
+   "0T6",
+   "0T7",
+   "0TJ",
+   "0TK",
+   "0TL",
+   "0TM",
+   "0TN",
+   "102",
+   "103",
+   "16Q",
+   "16R",
+   "16S",
+   "16T",
+   "16U",
+   "16V",
+   "0PL"
+  ]
+ },
+ {
+  "generation_nickname": "KT4",
+  "amazon_name": "Kindle (10th Generation)",
+  "serial_version": 1,
+  "jailbreak": "<a href=\"/jailbreaking/Sanctuary\">Sanctuary 5.16.4 - 5.18.3</a><br><br><a href=\"/jailbreaking/WinterBreak2\">WinterBreak2 < 5.16.4</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak < 5.18.1</a><br><br><a href=\"/jailbreaking/SpringBreak\">SpringBreak 5.18.1.1.1</a><br><br><a href=\"/jailbreaking/AdBreak\">AdBreak 5.18.1 - 5.18.5.0.1</a>",
+  "device_codes": [
+   "10L",
+   "0WF",
+   "0WG",
+   "0WH",
+   "0WJ",
+   "0VB"
+  ]
+ },
+ {
+  "generation_nickname": "KOA3",
+  "amazon_name": "Kindle Oasis (10th Generation)",
+  "serial_version": 1,
+  "jailbreak": "<a href=\"/jailbreaking/Sanctuary\">Sanctuary 5.16.4 - 5.18.3</a><br><br><a href=\"/jailbreaking/WinterBreak2\">WinterBreak2 < 5.16.4</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak < 5.18.1</a>",
+  "device_codes": [
+   "11L",
+   "0WQ",
+   "0WP",
+   "0WN",
+   "0WM",
+   "0WL"
+  ]
+ },
+ {
+  "generation_nickname": "PW5",
+  "amazon_name": "Kindle Paperwhite (11th Generation)",
+  "serial_version": 1,
+  "jailbreak": "<a href=\"/jailbreaking/Sanctuary\">Sanctuary 5.16.4 - 5.18.3</a><br><br><a href=\"/jailbreaking/WinterBreak2\">WinterBreak2 < 5.16.4</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak < 5.18.1</a><br><br><a href=\"/jailbreaking/SpringBreak\">SpringBreak 5.19.2(.0.1)</a><br><br><a href=\"/jailbreaking/AdBreak\">AdBreak 5.18.1 - 5.18.5.0.1</a>",
+  "device_codes": [
+   "1LG",
+   "1Q0",
+   "1PX",
+   "1VD",
+   "219",
+   "21A",
+   "2BH",
+   "2BJ",
+   "2DK"
+  ]
+ },
+ {
+  "generation_nickname": "KT5",
+  "amazon_name": "Kindle (11th Generation) - 2022 Release",
+  "serial_version": 1,
+  "jailbreak": "<a href=\"/jailbreaking/Sanctuary\">Sanctuary 5.16.4 - 5.18.3</a><br><br><a href=\"/jailbreaking/WinterBreak2\">WinterBreak2 < 5.16.4</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak < 5.18.1</a><br><br><a href=\"/jailbreaking/SpringBreak\">SpringBreak 5.19.2(.0.1)</a><br><br><a href=\"/jailbreaking/AdBreak\">AdBreak 5.18.1 - 5.18.5.0.1</a>",
+  "device_codes": [
+   "22D",
+   "25T",
+   "23A",
+   "2AQ",
+   "2AP",
+   "1XH",
+   "22C"
+  ]
+ },
+ {
+  "generation_nickname": "KS",
+  "amazon_name": "Kindle Scribe - 2022 Release",
+  "serial_version": 1,
+  "jailbreak": "<a href=\"/jailbreaking/Sanctuary\">Sanctuary 5.16.4 - 5.18.3</a><br><br><a href=\"/jailbreaking/WinterBreak2\">WinterBreak2 < 5.16.4</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak < 5.18.1</a><br><br><a href=\"/jailbreaking/AdBreak\">AdBreak 5.18.1 - 5.18.5.0.1</a>",
+  "device_codes": [
+   "27J",
+   "2BL",
+   "263",
+   "227",
+   "2BM",
+   "23L",
+   "23M",
+   "270"
+  ]
+ },
+ {
+  "generation_nickname": "KT6",
+  "amazon_name": "Kindle (11th Generation) - 2024 Release",
+  "serial_version": 1,
+  "jailbreak": "<a href=\"/jailbreaking/Sanctuary\">Sanctuary 5.16.4 - 5.18.3</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak < 5.18.1</a><br><br><a href=\"/jailbreaking/AdBreak\">AdBreak 5.18.1 - 5.18.5.0.1</a>",
+  "device_codes": [
+   "3L5",
+   "3L6",
+   "3L4",
+   "3L3",
+   "A89",
+   "3L2",
+   "3KM"
+  ]
+ },
+ {
+  "generation_nickname": "PW6",
+  "amazon_name": "Kindle Paperwhite (12th Generation) - 2024 Release",
+  "serial_version": 1,
+  "jailbreak": "<a href=\"/jailbreaking/Sanctuary\">Sanctuary 5.16.4 - 5.18.3</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak < 5.18.1</a><br><br><a href=\"/jailbreaking/AdBreak\">AdBreak 5.18.1 - 5.18.5.0.1</a>",
+  "device_codes": [
+   "349",
+   "346",
+   "33X",
+   "33W",
+   "3HA",
+   "3H5",
+   "3H3",
+   "3H8",
+   "3J5",
+   "3JS"
+  ]
+ },
+ {
+  "generation_nickname": "KS2",
+  "amazon_name": "Kindle Scribe - 2024 Release",
+  "serial_version": 1,
+  "jailbreak": "<a href=\"/jailbreaking/Sanctuary\">Sanctuary 5.16.4 - 5.18.3</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak < 5.18.1</a>",
+  "device_codes": [
+   "3V0",
+   "3V1",
+   "3X5",
+   "3UV",
+   "3X4",
+   "3X3",
+   "41E",
+   "41D"
+  ]
+ },
+ {
+  "generation_nickname": "CS",
+  "amazon_name": "Kindle Colorsoft (1st Generation)",
+  "serial_version": 1,
+  "jailbreak": "<a href=\"/jailbreaking/Sanctuary\">Sanctuary 5.16.4 - 5.18.3</a><br><br><a href=\"/jailbreaking/WinterBreak\">WinterBreak < 5.18.1</a>",
+  "device_codes": [
+   "3H9",
+   "3H4",
+   "3HB",
+   "3H6",
+   "3H2",
+   "34X",
+   "3H7",
+   "3JT",
+   "3J6",
+   "456",
+   "455",
+   "4EP"
+  ]
+ },
+ {
+  "generation_nickname": "KS3",
+  "amazon_name": "Kindle Scribe (3rd Generation)",
+  "serial_version": 1,
+  "jailbreak": "None Available",
+  "device_codes": [
+   "4PG",
+   "4PE",
+   "4PL",
+   "4F8",
+   "4FA",
+   "454"
+  ]
+ },
+ {
+  "generation_nickname": "KSC",
+  "amazon_name": "Kindle Scribe Colorsoft (1st Generation)",
+  "serial_version": 1,
+  "jailbreak": "None Available",
+  "device_codes": [
+   "4VX",
+   "4PF",
+   "4PH",
+   "4F9",
+   "4FB",
+   "46P"
+  ]
+ },
+ {
+  "generation_nickname": "KT7",
+  "amazon_name": "Kindle (2026 release)",
+  "serial_version": 1,
+  "jailbreak": "None Available",
+  "device_codes": [
+   "6HQ",
+   "6HR",
+   "6HN",
+   "6HP",
+   "5W6",
+   "5W5",
+   "56T",
+   "56S",
+   "56U",
+   "56V"
+  ]
+ },
+ {
+  "generation_nickname": "PW7",
+  "amazon_name": "Kindle Paperwhite (2026 release)",
+  "serial_version": 1,
+  "jailbreak": "None Available",
+  "device_codes": [
+   "5R1",
+   "5R2",
+   "5R0",
+   "5R5",
+   "5R4",
+   "5R3",
+   "65N",
+   "65P",
+   "65Q"
+  ]
+ },
+ {
+  "generation_nickname": "CS2",
+  "amazon_name": "Kindle Colorsoft (2026 release)",
+  "serial_version": 1,
+  "jailbreak": "None Available",
+  "device_codes": [
+   "65R",
+   "65T",
+   "65S",
+   "5R9",
+   "5RB",
+   "5RA",
+   "5R7",
+   "5R8",
+   "5R6"
+  ]
+ }
+]
